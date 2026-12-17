@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) settings. The site is plain HTML; this only keeps repo-only files from being served.
+exclude:
+  - CLAUDE.md
+  - .gitattributes
